@@ -31,7 +31,7 @@ First, we need to tell our application where the MongoDb server can be contacted
 
 More on connectionstrings can be found [here](http://www.mongodb.org/display/DOCS/CSharp+Driver+Tutorial#CSharpDriverTutorial-Connectionstrings). <sub>Since v1.4.1 MongoRepository will default to Acknowledged WriteConcern since it internally uses the new MongoClient object; you can still specify [Unacknowledged Writeconcerns](http://docs.mongodb.org/manual/reference/connection-string/)</sub>. The database name will be **SampleProject**. Don't worry if the database doesn't exist (yet). MongoDb will automatically create the database when required.
 
-The connectionstring's name has to be _MongoServerSettings_ as MongoRepository defaults to that name. If you don't want that, or want to provide more than one connectionstring then take a look in the *Advanced usage* section below.
+The connectionstring's name is `MongoServerSettings` for this example as MongoRepository defaults to that name. If you don't want that, or want to provide more than one connectionstring then take a look in the *Advanced usage* section below.
 
 ## Define entities
 
@@ -177,6 +177,8 @@ Press any key...
 *Tip: A handy tool for visualising MongoDb's databases, collections, documents etc. is [MongoVUE](http://www.mongovue.com/)*. If you remove, comment out or set a breakpoint at the line where the customers are deleted you can use this tool to quickly analyse what's going on in MongoDb.
 
 # Advanced usage
+
+By default MongoRepository uses a connectionstring named `MongoServerSettings`; however you can create your own connectionstrings easily and pass them into the repository's constructor to have the repository use that specific connectionstring.
 
 By default MongoRepository names the collection to store entities in as the entityname:
 
