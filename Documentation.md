@@ -174,7 +174,7 @@ Mystery customer 2: Jane (having 1 products)
 Press any key...
 ```
 
-*Tip: A handy tool for visualising MongoDb's databases, collections, documents etc. is [MongoVUE](http://www.mongovue.com/)*. If you remove, comment out or set a breakpoint at the line where the customers are deleted you can use this tool to quickly analyse what's going on in MongoDb.
+*Tip: A handy tool for visualising MongoDb's databases, collections, documents etc. is [MongoVUE](http://www.mongovue.com/)* (**Update**: [Read this first!](http://blog.robiii.nl/2014/10/mongovue-gridfs-bug.html#abandoned)).  If you remove, comment out or set a breakpoint at the line where the customers are deleted you can use this tool to quickly analyse what's going on in MongoDb.
 
 # Advanced usage
 
